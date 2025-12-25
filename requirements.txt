@@ -1,0 +1,26 @@
+# Core dependencies
+numpy>=1.21
+pandas>=1.5
+matplotlib>=3.5
+seaborn>=0.12
+
+# Machine learning
+scikit-learn>=1.2
+xgboost>=2.0
+imblearn>=0.0 
+imbalanced-learn>=0.11
+
+# Explainability
+shap>=0.43
+lime>=0.2
+eli5>=0.13
+optuna>=3.0 
+
+# Gradient boosting alternatives
+catboost>=1.2 
+
+# Utility and persistence
+joblib>=1.3
+
+# Data visualization & inspection
+plotly>=5.18 
